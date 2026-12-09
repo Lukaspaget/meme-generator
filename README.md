@@ -1,4 +1,4 @@
-# Meme Generator 🐳
+# Meme Generator 
 
 Preprosta spletna aplikacija za izdelavo memov. Uporabnik naloži sliko, vpiše zgornji in spodnji tekst, aplikacija pa vrne novo sliko v klasičnem meme formatu.
 
